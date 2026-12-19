@@ -18,8 +18,11 @@ spring:
 seguridad:
   jwt:
     secreto: ${JWT_SECRETO:clave-local-boveda-mitica-solo-desarrollo-2026}
-  rutas-publicas:
-  rutas-publicas-get:
+  rutas-publicas: /interno/**
+  rutas-publicas-get: /api/ediciones,/api/productos,/api/productos/destacados,/api/productos/{id}
+
+servicio:
+  clave-interna: ${CLAVE_INTERNA:clave-interna-local-boveda}
 
 management:
   endpoints:
