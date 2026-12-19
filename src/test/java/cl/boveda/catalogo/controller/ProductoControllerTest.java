@@ -38,7 +38,7 @@ class ProductoControllerTest {
 
     private static final String PRODUCTO = """
         {"sku":"PE-001","nombre":"Sobre El Reto","descripcion":"Sobre de 10 cartas","edicion":"PRIMERA_ERA",
-         "tipo":"SOBRE","rareza":"COMUN","precio":2990,"stock":50,"ilustracion":"dragon","destacado":true}
+         "tipo":"SOBRE","rareza":"COMUN","precio":2990,"stock":50,"ilustracion":"dragon","imagenUrl":"https://cdn.ejemplo.cl/sobre.png","destacado":true}
         """;
 
     @Autowired

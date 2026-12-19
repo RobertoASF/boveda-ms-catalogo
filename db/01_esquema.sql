@@ -22,6 +22,7 @@ CREATE TABLE productos (
     precio         NUMBER(10)     NOT NULL CONSTRAINT ck_productos_precio CHECK (precio > 0),
     stock          NUMBER(6)      NOT NULL CONSTRAINT ck_productos_stock CHECK (stock >= 0),
     ilustracion    VARCHAR2(40)   NOT NULL,
+    imagen_url     VARCHAR2(500),
     destacado      NUMBER(1)      DEFAULT 0 NOT NULL CONSTRAINT ck_productos_destacado CHECK (destacado IN (0, 1)),
     activo         NUMBER(1)      DEFAULT 1 NOT NULL CONSTRAINT ck_productos_activo CHECK (activo IN (0, 1)),
     fecha_creacion TIMESTAMP      DEFAULT SYSTIMESTAMP NOT NULL

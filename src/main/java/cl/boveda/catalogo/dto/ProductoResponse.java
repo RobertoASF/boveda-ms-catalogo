@@ -14,6 +14,7 @@ public record ProductoResponse(
     Integer precio,
     Integer stock,
     String ilustracion,
+    String imagenUrl,
     boolean destacado,
     boolean activo) {
 }

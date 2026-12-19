@@ -34,6 +34,6 @@ public final class Datos {
 
     public static ProductoRequest solicitud(String sku) {
         return new ProductoRequest(sku, "Sobre de prueba", "Sobre sintético para pruebas", "PRIMERA_ERA",
-            TipoProducto.SOBRE, Rareza.RARA, 3990, 10, "dragon", true);
+            TipoProducto.SOBRE, Rareza.RARA, 3990, 10, "dragon", " https://cdn.ejemplo.cl/sobre.png ", true);
     }
 }
