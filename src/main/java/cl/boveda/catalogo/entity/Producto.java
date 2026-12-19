@@ -61,6 +61,10 @@ public class Producto {
     @Column(nullable = false, length = 40)
     private String ilustracion;
 
+    /** Foto del producto; si falta, el FrontEnd dibuja la ilustración. */
+    @Column(name = "imagen_url", length = 500)
+    private String imagenUrl;
+
     @Column(nullable = false)
     private boolean destacado;
 

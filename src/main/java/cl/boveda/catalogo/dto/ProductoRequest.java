@@ -46,5 +46,9 @@ public record ProductoRequest(
     @Pattern(regexp = "^[a-z0-9-]{2,40}$", message = "La ilustración usa minúsculas, números o guiones")
     String ilustracion,
 
+    @Size(max = 500, message = "La URL de la imagen admite hasta 500 caracteres")
+    @Pattern(regexp = "^$|^https://\\S+$", message = "La imagen debe ser una URL https")
+    String imagenUrl,
+
     Boolean destacado) {
 }

@@ -28,6 +28,7 @@ public final class ProductoMapper {
             producto.getPrecio(),
             producto.getStock(),
             producto.getIlustracion(),
+            producto.getImagenUrl(),
             producto.isDestacado(),
             producto.isActivo());
     }
@@ -47,6 +48,7 @@ public final class ProductoMapper {
         destino.setPrecio(datos.precio());
         destino.setStock(datos.stock());
         destino.setIlustracion(datos.ilustracion());
+        destino.setImagenUrl(datos.imagenUrl() == null || datos.imagenUrl().isBlank() ? null : datos.imagenUrl().trim());
         destino.setDestacado(Boolean.TRUE.equals(datos.destacado()));
     }
 }
