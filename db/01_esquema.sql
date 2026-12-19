@@ -1,0 +1,2 @@
+-- Tablas del microservicio de catalogo.
+-- Ejecutar conectado como BOVEDA_CATALOGO.
