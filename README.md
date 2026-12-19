@@ -64,7 +64,7 @@ Las rutas `/interno/**` no pasan por el gateway y exigen la cabecera `X-Clave-In
 Ejecutar conectado como `BOVEDA_CATALOGO`:
 
 1. `db/01_esquema.sql`: tablas `ediciones` y `productos`.
-2. `db/02_datos.sql`: las 3 ediciones y los 15 productos (5 por edición).
+2. `db/02_datos.sql`: las 3 ediciones y los 16 productos (5 de Primera Era, 5 de Primer Bloque y 6 de Imperio).
 
 ## Variables de entorno
 
