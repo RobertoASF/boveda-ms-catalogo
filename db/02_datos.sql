@@ -1,4 +1,4 @@
--- Ediciones y los 15 productos del catálogo: 5 de Primera Era, 5 de Primer Bloque y 5 de Imperio.
+-- Ediciones y los 16 productos del catálogo: 5 de Primera Era, 5 de Primer Bloque y 6 de Imperio (expansión Drácula).
 -- Precios en pesos chilenos.
 
 INSERT INTO ediciones (id, codigo, nombre, descripcion, orden) VALUES
@@ -6,7 +6,7 @@ INSERT INTO ediciones (id, codigo, nombre, descripcion, orden) VALUES
 INSERT INTO ediciones (id, codigo, nombre, descripcion, orden) VALUES
     (2, 'PRIMER_BLOQUE', 'Primer Bloque', 'Espada Sagrada, Helénica, Hijos de Daana y Dominios de Ra, con sus civilizaciones y razas.', 2);
 INSERT INTO ediciones (id, codigo, nombre, descripcion, orden) VALUES
-    (3, 'IMPERIO', 'Imperio', 'El formato competitivo vigente, con reglas y productos actuales.', 3);
+    (3, 'IMPERIO', 'Imperio', 'El formato competitivo vigente. Su expansión más reciente es Drácula.', 3);
 
 INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
     ('PE-RETO-SOB', 'Sobre El Reto', 'Sobre de 10 cartas de la edición que dio inicio a Mitos y Leyendas.', 1, 'SOBRE', 'COMUN', 2990, 120, 'reto', 1);
@@ -31,14 +31,16 @@ INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, preci
     ('PB-OLIM-MIT', 'Carta mítica foil Primer Bloque', 'Carta de rareza mítica con acabado foil, seleccionada de las ediciones de Primer Bloque.', 2, 'CARTA', 'MITICA', 24990, 4, 'olimpo', 1);
 
 INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('IM-BASE-SOB', 'Sobre Imperio', 'Sobre de 11 cartas del formato Imperio, legal para torneos vigentes.', 3, 'SOBRE', 'COMUN', 3990, 150, 'imperio', 1);
+    ('IM-DRAC-DIS', 'Display Drácula: Rey Vampiro + 1 Buy a Box al azar', 'Caja de 24 sobres de superación de Drácula con 1 buy a box exclusiva al azar entre 4 modelos. Cada sobre trae 1 carta real o superior, 3 cortesanos, 5 vasallos, 1 carta Inmortal y 1 oro con habilidad.', 3, 'DISPLAY', 'ULTRA_RARA', 65990, 12, 'imperio', 1);
 INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('IM-INIC-MAZ', 'Mazo de inicio Imperio', 'Mazo listo para jugar de 50 cartas con guía de reglas del formato Imperio.', 3, 'MAZO', 'RARA', 15990, 40, 'corona', 0);
+    ('IM-DRAC-DI3', '3 Display Drácula: Rey Vampiro + 3 Buy a Box al azar', 'Pack de 3 displays de Drácula (72 sobres de superación) con 3 buy a box exclusivas al azar.', 3, 'DISPLAY', 'ULTRA_RARA', 177990, 0, 'estandarte', 0);
 INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('IM-BASE-DIS', 'Display Imperio', 'Caja sellada de 24 sobres del formato Imperio, ideal para drafts y sellados.', 3, 'DISPLAY', 'ULTRA_RARA', 84990, 10, 'estandarte', 0);
+    ('IM-DRAC-KCN', 'Kit Batalla Drácula: Cazadores Nocturnos', 'Kit de batalla con 1 oro conmemorativo Drácula 2026, 6 cartas nuevas y 4 reprints exclusivos del kit, más 8 sobres de superación.', 3, 'MAZO', 'RARA', 26990, 30, 'escudo', 1);
 INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('IM-CARP-ACC', 'Carpeta coleccionista Imperio', 'Carpeta de 20 páginas con 9 bolsillos por página para guardar la colección.', 3, 'ACCESORIO', 'COMUN', 9990, 25, 'carpeta', 0);
+    ('IM-DRAC-KHN', 'Kit Batalla Drácula: Hijos de la Noche', 'Kit de batalla con 1 oro conmemorativo Drácula 2026, 6 cartas nuevas y 4 reprints exclusivos del kit, más 8 sobres de superación.', 3, 'MAZO', 'RARA', 26990, 30, 'gotico', 0);
 INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('IM-PROT-ACC', 'Protectores Imperio', 'Paquete de 100 protectores mate de tamaño estándar para cartas.', 3, 'ACCESORIO', 'COMUN', 4990, 60, 'escudo', 0);
+    ('IM-DRAC-RUT', 'Producto Especial: Ruthven el Vampiro', 'Producto especial con 8 cartas nuevas y 7 reprints exclusivos, más 8 sobres de Drácula, para complementar tu estrategia.', 3, 'MAZO', 'MITICA', 29990, 20, 'corona', 0);
+INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
+    ('IM-DRAC-CAR', 'Producto Especial: Carmilla la Condesa', 'Producto especial con 8 cartas nuevas y 7 reprints exclusivos, más 8 sobres de Drácula, para complementar tu estrategia.', 3, 'MAZO', 'MITICA', 29990, 20, 'dragon', 0);
 
 COMMIT;
