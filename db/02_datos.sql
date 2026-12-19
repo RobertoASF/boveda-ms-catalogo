@@ -8,27 +8,27 @@ INSERT INTO ediciones (id, codigo, nombre, descripcion, orden) VALUES
 INSERT INTO ediciones (id, codigo, nombre, descripcion, orden) VALUES
     (3, 'IMPERIO', 'Imperio', 'El formato competitivo vigente. Su expansión más reciente es Drácula.', 3);
 
-INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('PE-RETO-SOB', 'Sobre El Reto', 'Sobre de 10 cartas de la edición que dio inicio a Mitos y Leyendas.', 1, 'SOBRE', 'COMUN', 2990, 120, 'reto', 1);
-INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('PE-GOTI-MAZ', 'Mazo Mundo Gótico', 'Mazo preconstruido de 50 cartas con vampiros, licántropos y criaturas de la noche.', 1, 'MAZO', 'RARA', 12990, 35, 'gotico', 0);
-INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('PE-NAHU-DIS', 'Display La Ira del Nahual', 'Caja sellada de 24 sobres de La Ira del Nahual, inspirada en las culturas mesoamericanas.', 1, 'DISPLAY', 'ULTRA_RARA', 64990, 8, 'nahual', 1);
-INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('PE-RAGN-SOB', 'Sobre Ragnarök', 'Sobre de 10 cartas con los dioses y guerreros de la mitología nórdica.', 1, 'SOBRE', 'COMUN', 2990, 90, 'ragnarok', 0);
-INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('PE-DRAG-PRO', 'Carta promocional Espíritu de Dragón', 'Carta promocional con acabado foil de la edición Espíritu de Dragón, en protector rígido.', 1, 'CARTA', 'PROMOCIONAL', 19990, 5, 'dragon', 0);
+INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado, imagen_url) VALUES
+    ('PE-LOOT-2026', 'Lootbox Primera Era 2026 + 2 Buy a Box', 'Caja con 15 cartas exclusivas seleccionadas entre las mejores del formato Primera Era, con premios sorpresa en su interior. Pensada para comenzar o retomar el formato. Incluye 2 buy a box.', 1, 'SOBRE', 'RARA', 29990, 25, 'reto', 1, 'https://cdn.shopify.com/s/files/1/0103/3601/0303/files/MockupCajaCofre.png?v=1795728639');
+INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado, imagen_url) VALUES
+    ('PE-HALL-ABI', 'Producto Especial Halloween: Abismo + 1 Buy a Box', 'Edición de Halloween con 24 cartas nuevas para Ragnarök, Mundo Gótico y Espíritu de Dragón, con opciones para todas las razas y cartas de soporte. Trae 8 sobres de Leyendas Primera Era 4.0 y 1 buy a box.', 1, 'MAZO', 'MITICA', 29990, 20, 'gotico', 1, 'https://cdn.shopify.com/s/files/1/0103/3601/0303/files/RenderAbismo_a732582a-e172-46d9-833d-698d50828c22.png?v=1790286640');
+INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado, imagen_url) VALUES
+    ('PE-HALL-TIN', 'Producto Especial Halloween: Tinieblas + 1 Buy a Box', 'Edición de Halloween con 24 cartas nuevas para El Reto, La Ira del Nahual y Espíritu de Dragón, con opciones para todas las razas y cartas de soporte. Trae 8 sobres de Leyendas Primera Era 4.0 y 1 buy a box.', 1, 'MAZO', 'MITICA', 29990, 20, 'nahual', 0, 'https://cdn.shopify.com/s/files/1/0103/3601/0303/files/RenderTinieblas.png?v=1790286498');
+INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado, imagen_url) VALUES
+    ('PE-MUPE-HOR', 'Mundos Perdidos 2026: Horda Esteparia + Buy a Box', 'Expansión para el formato Primera Era Extendido centrada en Espíritu de Dragón: 15 cartas nuevas, 3 cartas rework y sobres de la edición. Incluye buy a box.', 1, 'MAZO', 'RARA', 26990, 30, 'dragon', 0, 'https://cdn.shopify.com/s/files/1/0103/3601/0303/files/mphorda.png?v=1782501215');
+INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado, imagen_url) VALUES
+    ('PE-MUPE-LOC', 'Mundos Perdidos 2026: Locura de Dragón + Buy a Box', 'Expansión para el formato Primera Era Extendido centrada en Ragnarök: 15 cartas nuevas, 3 cartas rework y sobres de la edición. Incluye buy a box.', 1, 'MAZO', 'RARA', 26990, 30, 'ragnarok', 0, 'https://cdn.shopify.com/s/files/1/0103/3601/0303/files/mplocura.png?v=1782501216');
 
-INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('PB-ESPA-SOB', 'Sobre Espada Sagrada', 'Sobre de 11 cartas con caballeros, faeries y la leyenda artúrica.', 2, 'SOBRE', 'COMUN', 3490, 100, 'espada', 1);
-INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('PB-HELE-MAZ', 'Mazo Helénica', 'Mazo preconstruido de 50 cartas con héroes, titanes y dioses del Olimpo.', 2, 'MAZO', 'RARA', 13990, 30, 'helenica', 0);
-INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('PB-DAAN-SOB', 'Sobre Hijos de Daana', 'Sobre de 11 cartas con druidas, sidhes y guerreros de la tradición celta.', 2, 'SOBRE', 'COMUN', 3490, 80, 'daana', 0);
-INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('PB-RA-DIS', 'Display Dominios de Ra', 'Caja sellada de 24 sobres de Dominios de Ra, con faraones, sacerdotes y dioses egipcios.', 2, 'DISPLAY', 'ULTRA_RARA', 72990, 6, 'ra', 0);
-INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado) VALUES
-    ('PB-OLIM-MIT', 'Carta mítica foil Primer Bloque', 'Carta de rareza mítica con acabado foil, seleccionada de las ediciones de Primer Bloque.', 2, 'CARTA', 'MITICA', 24990, 4, 'olimpo', 1);
+INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado, imagen_url) VALUES
+    ('PB-LPB45-DIS', 'Display Leyendas Primer Bloque 4.5 + 2 Buy a Box', 'Caja de sobres de la versión 4.5 de Leyendas Primer Bloque, marcados con el sello de la nueva versión. Suma cartas Secretas y sube a frecuencia Legendaria algunas cartas del meta actual. Incluye 2 buy a box.', 2, 'DISPLAY', 'ULTRA_RARA', 65990, 10, 'espada', 1, 'https://cdn.shopify.com/s/files/1/0103/3601/0303/files/Display-Leyendas-PB-4.5.png?v=1795467036');
+INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado, imagen_url) VALUES
+    ('PB-RAC-OLIM', 'Colección Racial Primer Bloque 2026: Olímpico + 4 Buy a Box', 'Base de Aliados Olímpicos para el formato Racial: 3 reprints, 3 reprints con arte alternativo, 2 reworks y 4 cartas nuevas. Incluye 4 buy a box.', 2, 'MAZO', 'RARA', 26990, 25, 'olimpo', 1, 'https://cdn.shopify.com/s/files/1/0103/3601/0303/files/Coleccion_Racial_Olimpico_2026.png?v=1793132464');
+INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado, imagen_url) VALUES
+    ('PB-RAC-CABA', 'Colección Racial Primer Bloque 2026: Caballero + 4 Buy a Box', 'Base de Aliados Caballero para el formato Racial: 3 reprints, 3 reprints con arte alternativo, 2 reworks y 4 cartas nuevas. Incluye 4 buy a box.', 2, 'MAZO', 'RARA', 26990, 25, 'escudo', 0, 'https://cdn.shopify.com/s/files/1/0103/3601/0303/files/ColeccionRacialCaballero2026.png?v=1793127132');
+INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado, imagen_url) VALUES
+    ('PB-RAC-DRAG', 'Colección Racial Primer Bloque 2026: Dragón + 4 Buy a Box', 'Base de Aliados Dragón para el formato Racial: 3 reprints, 3 reprints con arte alternativo, 2 reworks y 4 cartas nuevas. Incluye 4 buy a box.', 2, 'MAZO', 'RARA', 26990, 25, 'dragon', 0, 'https://cdn.shopify.com/s/files/1/0103/3601/0303/files/Coleccion_Racial_Dragon_2026.png?v=1793128731');
+INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado, imagen_url) VALUES
+    ('PB-RAC-FAER', 'Colección Racial Primer Bloque 2026: Faerie + 4 Buy a Box', 'Base de Aliados Faerie para el formato Racial: 3 reprints, 3 reprints con arte alternativo, 2 reworks y 4 cartas nuevas. Incluye 4 buy a box.', 2, 'MAZO', 'RARA', 26990, 25, 'daana', 0, 'https://cdn.shopify.com/s/files/1/0103/3601/0303/files/Coleccion_Racial_Faerie_2026.png?v=1793132283');
 
 INSERT INTO productos (sku, nombre, descripcion, edicion_id, tipo, rareza, precio, stock, ilustracion, destacado, imagen_url) VALUES
     ('IM-DRAC-DIS', 'Display Drácula: Rey Vampiro + 1 Buy a Box al azar', 'Caja de 24 sobres de superación de Drácula con 1 buy a box exclusiva al azar entre 4 modelos. Cada sobre trae 1 carta real o superior, 3 cortesanos, 5 vasallos, 1 carta Inmortal y 1 oro con habilidad.', 3, 'DISPLAY', 'ULTRA_RARA', 65990, 12, 'imperio', 1, 'https://cdn.shopify.com/s/files/1/0103/3601/0303/files/Display_DRACULA_3D_04ddb90c-d0b8-4624-893e-f3563d9d261a.png?v=1789587030');
